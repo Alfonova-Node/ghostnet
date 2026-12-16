@@ -1,0 +1,67 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Alfonova",
+    "email": "monichawellagady@gmail.com",
+    "description": "Independent open-source builder shipping AI infrastructure in public. Maintainer of GhostNet (privacy-preserving inference subnet), GhostPay (private x402 payments via AnomaPay SDK), GasPay (Starknet SEED Grants acceptee — pay swap fees in stablecoin, no account abstraction), and PayPerSec (x402 pay-per-call infrastructure, live). Everything MIT-licensed, built end-to-end, verified in public repos.",
+    "webpageUrl": {
+      "url": "https://github.com/Alfonova-Node"
+    }
+  },
+  "projects": [
+    {
+      "guid": "ghostnet",
+      "name": "GhostNet",
+      "description": "GhostNet is an open-source privacy-preserving inference subnet for Bittensor. Miners compete to serve AI inference over prompts they provably cannot read: clients submit obfuscated/encrypted prompts, and every response carries a hash-chained computation attestation — a receipt binding the answer to the exact query commitment and output digest. Validators score miners on utility (against private canary queries whose ground truth only the validator knows) and privacy integrity (attestation validity, zero plaintext leakage, prompt-inversion probes, honeypot tokens). A violating miner deterministically fails: weight 0, frozen 8 epochs. Privacy is a hard gate, not a bonus. Goal: let agents handling medical, legal and financial data use open inference networks without exposing users. Ships with a local PoC passing 4/4 anti-gaming tests and a public demo.",
+      "webpageUrl": {
+        "url": "https://github.com/Alfonova-Node/ghostnet"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Alfonova-Node/ghostnet"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["ai", "privacy", "cryptography", "machine-learning", "developer-tools", "bittensor", "inference", "agents"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "address": "",
+        "description": "Direct bank transfer — account details and tax documentation provided on request via email."
+      },
+      {
+        "guid": "crypto-wallet",
+        "type": "other",
+        "address": "",
+        "description": "BTC or stablecoin transfer also accepted. Address provided on request via email."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "ghostnet-dev-yearly",
+        "status": "active",
+        "name": "GhostNet protocol development",
+        "description": "One year of full-time development: hardening the attestation scheme (TEE/ZK paths), Python/TypeScript SDKs, MCP tool wrapper for agent frameworks, public attestation explorer, and an independent security audit.",
+        "amount": 50000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["bank-transfer", "crypto-wallet"]
+      },
+      {
+        "guid": "starter-support",
+        "status": "active",
+        "name": "Starter support",
+        "description": "Bootstrap contribution covering infrastructure (subnet nodes, validator hot wallets, CI) and part-time development.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["bank-transfer", "crypto-wallet"]
+      }
+    ]
+  }
+}
