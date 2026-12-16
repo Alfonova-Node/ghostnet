@@ -44,10 +44,11 @@ docs/INCENTIVE_DESIGN.md — full incentive mechanism & anti-gaming analysis
 ## Status
 
 - [x] Concept & incentive design
-- [ ] Protocol implementation
-- [ ] Miner/validator neurons
-- [ ] Bittensor testnet deployment (NetUID TBD)
-- [ ] Demo video
+- [x] Protocol implementation (`ghost/protocol.py` — Synapse schemas, attestation format)
+- [x] Miner/validator neurons (`neurons/` — canary generation, scoring with hard privacy gate, weight setting)
+- [x] Local PoC — `scripts/run_local_test.py` passes 4/4 anti-gaming tests
+- [x] Demo video — [ghostnet_demo.mp4](https://github.com/Alfonova-Node/ghostnet/releases/download/demo-v1/ghostnet_demo.mp4)
+- [ ] Bittensor testnet deployment (NetUID TBD — after submission)
 
 ## Pre-existing work disclosure
 
